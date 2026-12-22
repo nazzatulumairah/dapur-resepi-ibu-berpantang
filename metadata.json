@@ -1,0 +1,6 @@
+{
+  "name": "Dapur Resepi Ibu",
+  "description": "Platform resepi berpantang tradisional Malaysia dwibahasa (BM/EN) daripada buku Resipi Ibu Berpantang bersama pembantu AI Chef Fazalina.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
